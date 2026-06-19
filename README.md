@@ -221,23 +221,6 @@ However, Airflow runs dbt inside Docker containers, so the container-accessible 
 
 A dbt profile is required.
 
-Example:
-
-```yaml
-crypto_dbt:
-  outputs:
-    dev:
-      type: postgres
-      host: localhost
-      user: crypto_user
-      pass: crypto_pass
-      port: 5433
-      dbname: crypto_dw
-      schema: analytics
-      threads: 1
-
-  target: dev
-```
 
 Note:
 
