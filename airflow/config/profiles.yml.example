@@ -1,0 +1,13 @@
+crypto_dbt:
+outputs:
+dev:
+type: postgres
+host: <postgres_host>
+user: <postgres_user>
+pass: <postgres_password>
+port: <postgres_port>
+dbname: <database_name>
+schema: analytics
+threads: 1
+
+target: dev

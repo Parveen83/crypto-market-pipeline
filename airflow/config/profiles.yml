@@ -1,0 +1,13 @@
+crypto_dbt:
+  outputs:
+    dev:
+      type: postgres
+      host: crypto-postgres-dw
+      user: crypto_user
+      pass: crypto_pass
+      port: 5432
+      dbname: crypto_dw
+      schema: analytics
+      threads: 1
+
+  target: dev
